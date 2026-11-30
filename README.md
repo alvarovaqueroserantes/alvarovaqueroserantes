@@ -7,7 +7,6 @@ I work as an AI Engineer, Forward Deployed Engineer and Solutions Architect: I u
 ## Projects
 
 - [Passive House AI Copilot](https://github.com/alvarovaqueroserantes/passive-house-ai-copilot): AI assistant for Passive House energy models.
-- [Waste-to-Biomethane Planner](https://github.com/alvarovaqueroserantes/waste-to-biomethane-planner): multi-agent tool to find and rank biomethane plant sites.
 - [Operations Intelligence MCP](https://github.com/alvarovaqueroserantes/operations-intelligence-mcp): supply-chain decision support for AI assistants.
 - [SAP RBAC Role Miner](https://github.com/alvarovaqueroserantes/sap-rbac-role-miner): SAP role design with segregation-of-duties checks.
 - [Capital Observatory](https://github.com/alvarovaqueroserantes/capital-observatory): cited, point-in-time analysis of public investment filings.
