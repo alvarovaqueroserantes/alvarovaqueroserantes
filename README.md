@@ -4,8 +4,6 @@ Physicist turned AI engineer. I build AI solutions for real problems in differen
 
 I work as an **AI Engineer, Forward-Deployed Engineer (FDE) and Solutions Architect**: I understand the problem, design the solution and build it.
 
-All featured projects are sanitized: no client data, synthetic samples only, and neutral names.
-
 ## Featured projects
 
 ### Energy & sustainability
